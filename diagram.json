@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "ESP32 Enigma",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -134.4, "left": -14.36, "attrs": {} },
+    {
+      "type": "wokwi-ssd1306",
+      "id": "oled",
+      "top": 265.9,
+      "left": 30.7,
+      "attrs": { "i2cAddress": "0x3C" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 181.1, "left": 220.6, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": 180, "left": 330, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot3", "top": 180, "left": 440, "attrs": {} }
+  ],
+  "connections": [
+    [ "oled:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "oled:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "oled:SDA", "esp:21", "green", [ "v0" ] ],
+    [ "oled:SCL", "esp:22", "blue", [ "v0" ] ],
+    [ "pot1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pot1:SIG", "esp:34", "yellow", [ "v0" ] ],
+    [ "pot2:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "pot2:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pot2:SIG", "esp:35", "yellow", [ "v0" ] ],
+    [ "pot3:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "pot3:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "pot3:SIG", "esp:32", "yellow", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
